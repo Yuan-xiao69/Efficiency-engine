@@ -1,0 +1,10 @@
+name: efficiency_engine
+version: 7.0.0
+description: "Efficiency Engine V7 — 状态机 + 专用优先"
+kind: standalone
+provides_hooks:
+  - pre_llm_call
+  - post_llm_call
+  - pre_tool_call
+  - post_tool_call
+  - on_session_start

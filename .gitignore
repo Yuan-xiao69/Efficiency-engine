@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.cache/
+tools_cache.json
+*.exe
+ml_model/bge_small_zh/model.safetensors
+ml_model/bge_small_zh/pytorch_model.bin
+ml_model/heads/heads.pt
+.DS_Store
+*.log

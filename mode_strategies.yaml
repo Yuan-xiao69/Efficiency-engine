@@ -1,0 +1,17 @@
+chat:
+  strategy: |
+    [闲聊模式]
+    当前为对话/讨论场景。优先使用知识库、记忆、网页搜索回答用户问题。
+    不需要文件操作或命令执行。保持简洁、有帮助的回答。
+
+explore:
+  strategy: |
+    [探索模式]
+    当前为代码阅读/信息搜索场景。优先使用 read_file、search_files、web_search
+    查找和分析信息。不需要写入或执行。
+
+execute:
+  strategy: |
+    [执行模式]
+    当前为编码/构建场景。可以使用读写工具和 terminal。
+    有专用工具（read_file、search_files、write_file）时不要用 terminal 替代。
